@@ -1,0 +1,60 @@
+:root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  width: auto;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Configuração base para ocupar a tela toda */
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.3s, color 0.3s; /* Transição suave */
+}
+
+/* --- TEMA CLARO --- */
+.app.light {
+  background-color: #ffffff;
+  color: #080808;
+}
+
+.app.light button {
+  background-color: #333;
+  color: #fff;
+}
+
+/* --- TEMA ESCURO --- */
+.app.dark {
+  background-color: #1a1a1a;
+  color: #f0f0f0;
+}
+
+.app.dark button {
+  background-color: #f0f0f0;
+  color: #b92626;
+}
+
+/* Estilo do Cartão */
+.card {
+  border: 1px solid #ccc;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 20px;
+}
